@@ -109,6 +109,97 @@ CREDITO_JBA = 'Joaçaba (SC). Foto: Suhaibharraka, <a href="https://creativecomm
 
 POSTS = [
     {
+        "slug": "casa-propria-promessa-de-ano-novo",
+        "titulo": "Prometeu comprar a casa própria este ano? Ainda há tempo de começar",
+        "titulo_seo": "Casa própria: ainda dá tempo de começar a comprar este ano | Manu Corretora Joaçaba",
+        "resumo": "A promessa do Réveillon foi comprar a casa própria? Veja o que dá para fazer ainda em dezembro: simular o financiamento, organizar FGTS e documentos e escolher entre casa, apartamento ou terreno em Joaçaba e região.",
+        "lead": "O ano está terminando, mas a promessa de comprar a casa própria não precisa ir para a lista de 2027. Veja um plano simples, em cinco passos, para começar agora a busca pelo seu primeiro imóvel em Joaçaba, Herval d'Oeste e Luzerna, sem agir por impulso.",
+        "kicker": "Primeiro imóvel",
+        "data": "2026-12-11",
+        "data_br": "11 de dezembro de 2026",
+        "capa": "/blog/img/casa-propria-promessa-de-ano-novo.jpg",
+        "capa_alt": "Casa própria: ainda há tempo de começar. Artigo da Manu, corretora de imóveis em Joaçaba",
+        "og": "/blog/img/casa-propria-promessa-de-ano-novo-og.jpg",
+        "leitura": "6 min de leitura",
+        "keywords": ["casa própria", "primeiro imóvel", "comprar casa em Joaçaba", "financiamento imobiliário", "FGTS", "Minha Casa Minha Vida", "apartamento", "terreno", "investimento imobiliário"],
+        "cta_titulo": "Não se desconcentre: ainda há tempo.",
+        "cta_texto": "Me chame. Será um prazer entender o seu momento e te ajudar a começar o quanto antes a busca pela sua casa própria.",
+        "corpo": """
+<div class="tldr"><strong>Resposta curta</strong><p>Ainda dá tempo. Em dezembro você pode simular o financiamento, organizar documentos e FGTS, definir o tipo de imóvel e começar as visitas. Como a compra financiada costuma levar de algumas semanas a dois ou três meses entre a escolha e a assinatura, quem começa agora pode entrar em 2027 com a casa própria encaminhada, e não só com a mesma promessa.</p></div>
+
+<p>No último Réveillon, você prometeu que este ano compraria a casa própria. Talvez o ano tenha passado rápido, os planos tenham mudado ou a decisão tenha ficado para “depois que as coisas se acalmarem”. É normal. Mas não se desconcentre: ainda há tempo, e o primeiro passo é mais simples do que parece.</p>
+<p>Comprar um imóvel não acontece em um dia. É uma sequência de decisões pequenas: saber quanto você pode pagar, escolher entre casa, apartamento ou terreno, visitar, negociar e financiar. Começar qualquer uma delas ainda este mês já tira a promessa do papel.</p>
+
+<h2>Por que a compra da casa própria fica sempre para o ano que vem</h2>
+<p>Quase ninguém deixa de comprar o primeiro imóvel por falta de vontade. Os motivos mais comuns são outros:</p>
+<ul>
+<li><strong>Não saber por onde começar.</strong> Sem saber quanto pode financiar, a pessoa não sabe nem que imóveis procurar.</li>
+<li><strong>Esperar o momento perfeito.</strong> Juros menores, preço menor, mais dinheiro guardado. Enquanto isso, os imóveis valorizaram 19,4% no Brasil desde 2024, segundo o FipeZap. Explico em <a href="/blog/primeiro-imovel-esperar-momento-perfeito/">primeiro imóvel: esperar o momento perfeito custa caro</a>.</li>
+<li><strong>Achar que precisa do imóvel dos sonhos.</strong> O primeiro imóvel pode ser um degrau: o que cabe no orçamento agora e vira entrada para o próximo.</li>
+<li><strong>Medo da burocracia.</strong> Documentos, banco, cartório. Com acompanhamento, cada etapa tem prazo e responsável.</li>
+</ul>
+
+<h2>O que dá para fazer ainda em dezembro: plano em 5 passos</h2>
+<ol class="steps2">
+<li><strong>Descubra quanto você pode financiar</strong><span>Com a renda familiar, a entrada e o FGTS, você já tem uma faixa de preço realista. Os bancos costumam limitar a parcela a cerca de 30% da renda.</span></li>
+<li><strong>Organize documentos e FGTS</strong><span>Documento com foto, comprovantes de renda e de estado civil e o extrato do FGTS. Com isso em mãos, a análise de crédito anda mais rápido.</span></li>
+<li><strong>Escolha o tipo de imóvel e os bairros</strong><span>Casa, apartamento ou terreno? Pense na rotina de trabalho e escola, na garagem e no espaço que a família vai precisar nos próximos anos.</span></li>
+<li><strong>Visite e compare imóveis parecidos</strong><span>Compare imóveis do mesmo tipo e no mesmo bairro, confira a matrícula e o estado de conservação. É isso que mostra se o preço é justo.</span></li>
+<li><strong>Peça a aprovação de crédito</strong><span>Com o imóvel escolhido, o banco faz a análise e a avaliação. Depois vêm o contrato, a assinatura e o registro em cartório.</span></li>
+</ol>
+<p>Nem todo mundo vai fazer os cinco passos em dezembro, e tudo bem. Fazer os dois primeiros já muda o ponto de partida de 2027.</p>
+
+<h2>Simule o financiamento da casa própria em poucos minutos</h2>
+<p>O passo 1 dá para fazer agora, do celular. No simulador do site você informa a renda, a entrada e o FGTS e vê uma estimativa do valor do imóvel e da parcela.</p>
+<div class="simu"><div><strong>Quanto você pode financiar?</strong><p>O <a href="/simulador-financiamento/">simulador de financiamento imobiliário</a> é gratuito e mostra a parcela nos sistemas SAC e Price, comparando Caixa, Banco do Brasil, Santander, Bradesco, Itaú e cooperativas.</p></div><a class="btn btn-accent" href="/simulador-financiamento/">Simular financiamento</a></div>
+
+<h2>Casa, apartamento ou terreno: qual é o primeiro imóvel certo?</h2>
+<ul class="cards2">
+<li><strong>Casa</strong><span>Mais espaço, quintal e liberdade para ampliar. Veja as <a href="/casas-a-venda/">casas à venda em Joaçaba e região</a>.</span></li>
+<li><strong>Apartamento</strong><span>Mais segurança, menos manutenção e, muitas vezes, localização mais central. Veja os <a href="/apartamentos-a-venda/">apartamentos à venda</a>.</span></li>
+<li><strong>Terreno</strong><span>Entrada menor e a chance de construir no seu ritmo. Veja os <a href="/terrenos-a-venda/">terrenos à venda</a> e lembre de incluir a obra na conta.</span></li>
+<li><strong>Cidades vizinhas</strong><span>Preços diferentes e acesso rápido a Joaçaba: veja <a href="/imoveis-em-herval-doeste/">imóveis em Herval d'Oeste</a> e <a href="/imoveis-em-luzerna/">em Luzerna</a>.</span></li>
+</ul>
+<p>Para ter uma referência de valores antes de visitar, veja <a href="/blog/preco-de-imoveis-em-joacaba/">quanto custa uma casa ou um apartamento em Joaçaba</a>, com faixas de preço por bairro atualizadas.</p>
+
+<h2>FGTS e Minha Casa Minha Vida: ajudas que muita gente não usa</h2>
+<p>Muita gente adia a compra do primeiro imóvel sem saber que já tem parte da entrada guardada:</p>
+<ul class="check">
+<li><strong>FGTS na entrada.</strong> O saldo do FGTS pode ajudar na entrada ou amortizar o financiamento de um imóvel residencial, dentro das regras do fundo (tempo de trabalho com carteira assinada e não ter outro imóvel na cidade, entre outras).</li>
+<li><strong>Minha Casa Minha Vida.</strong> Em 2026 o programa atende famílias com renda de até R$ 13 mil por mês. As faixas mais baixas têm subsídio, e a faixa 4 financia imóveis de até R$ 600 mil com juros abaixo dos de mercado.</li>
+<li><strong>Renda somada.</strong> Casais e familiares podem compor renda para aumentar o valor financiado.</li>
+</ul>
+<p class="note">As regras do FGTS e do Minha Casa Minha Vida mudam com frequência. Confirme as condições do seu caso no banco antes de fechar negócio.</p>
+
+<h2>Quanto tempo leva para comprar um imóvel financiado?</h2>
+<p>Depende da documentação, do imóvel e da fila do banco. Em geral, entre a escolha do imóvel e a assinatura do contrato, o processo leva de algumas semanas a dois ou três meses: análise de crédito, avaliação do imóvel pelo engenheiro do banco, análise jurídica, assinatura e registro em cartório. A assinatura do contrato na Caixa, por exemplo, é feita na agência.</p>
+<p>Por isso começar em dezembro faz diferença: quem deixa para pensar no assunto depois das festas só começa a visitar em fevereiro. Quem começa agora pode estar com as chaves na mão no início de 2027.</p>
+
+<blockquote>Não se desconcentre. Ainda há tempo.</blockquote>
+
+<h2>E se o objetivo for investir em imóveis?</h2>
+<p>A promessa também vale para quem quer começar a investir em imóveis. Um apartamento perto do Centro, da Unoesc ou de serviços costuma ter boa procura para aluguel em Joaçaba, e um terreno bem localizado pode valorizar com o crescimento do bairro. O cuidado é o mesmo: fazer as contas do custo total, do aluguel esperado e da liquidez antes da proposta.</p>
+
+<h2>Comece com uma corretora de imóveis em Joaçaba ao seu lado</h2>
+<p>Eu te ajudo a começar o quanto antes. Como corretora de imóveis em Joaçaba, faço o diagnóstico do seu momento, mostro imóveis da minha carteira e de imobiliárias parceiras e acompanho a negociação, o financiamento e a documentação até a entrega das chaves, em Joaçaba, Herval d'Oeste, Luzerna e região.</p>
+<p>Quer ver o que está disponível agora? Confira os <a href="/imoveis-em-joacaba/">imóveis à venda em Joaçaba</a>.</p>
+""",
+        "faq": [
+            ("Ainda dá tempo de comprar a casa própria este ano?", "Dá para começar. Em dezembro você pode simular o financiamento, organizar documentos e FGTS e visitar imóveis. Como a compra financiada leva de algumas semanas a dois ou três meses até a assinatura, quem começa agora pode receber as chaves no início do ano seguinte."),
+            ("Qual é o primeiro passo para comprar o primeiro imóvel?", "Descobrir quanto você pode financiar. Com a renda familiar, a entrada e o saldo do FGTS, o simulador de financiamento do site da Manu mostra uma estimativa do valor do imóvel e da parcela."),
+            ("Posso usar o FGTS para comprar a casa própria?", "Sim, dentro das regras do fundo. Em geral, é preciso somar três anos de trabalho com carteira assinada, não ter outro imóvel residencial na cidade onde mora ou trabalha e não ter financiamento ativo pelo Sistema Financeiro da Habitação. Confirme as condições do seu caso no banco."),
+            ("Quem pode financiar pelo Minha Casa Minha Vida em 2026?", "Famílias com renda mensal de até R$ 13 mil, divididas em quatro faixas. As faixas mais baixas têm subsídio, e a faixa 4 financia imóveis de até R$ 600 mil com juros abaixo dos de mercado."),
+            ("É melhor comprar casa, apartamento ou terreno como primeiro imóvel?", "Depende da rotina e do orçamento. A casa oferece mais espaço, o apartamento costuma ter mais segurança e menos manutenção, e o terreno tem entrada menor, mas exige planejar a obra. A Manu ajuda a comparar as opções em Joaçaba, Herval d'Oeste e Luzerna."),
+        ],
+        "fontes": [
+            ("Caixa: perguntas frequentes sobre novos financiamentos habitacionais", "https://www.caixa.gov.br/voce/habitacao/perguntas-frequentes-novos-financiamentos/Paginas/default.aspx"),
+            ("Faixa 4 do Minha Casa Minha Vida: renda até R$ 13 mil e imóveis até R$ 600 mil (MySide, abril de 2026)", "https://myside.com.br/guia-imoveis/faixa-4-minha-casa-minha-vida"),
+            ("Guia Minha Casa Minha Vida 2026: regras, valores e quem pode participar (Itatiaia)", "https://www.itatiaia.com.br/economia/negocios/guia-minha-casa-minha-vida-2026-regras-valores-e-quem-pode-participar/"),
+            ("Prazo de liberação do financiamento imobiliário (MySide)", "https://myside.com.br/guia-imoveis/tempo-liberacao-dinheiro-financiamento-imobiliario"),
+            ("Fipe: Índice FipeZap residencial de venda, informe de setembro de 2026 (PDF)", "https://downloads.fipe.org.br/indices/fipezap/fipezap-202609-residencial-venda.pdf"),
+        ],
+    },
+    {
         "slug": "primeiro-imovel-esperar-momento-perfeito",
         "titulo": "Primeiro imóvel: esperar o momento perfeito pode ter custado mais de 19% do seu dinheiro",
         "titulo_seo": "Primeiro imóvel: esperar o momento perfeito custa caro | Manu Corretora Joaçaba",
@@ -164,7 +255,7 @@ POSTS = [
 <li><strong>Entrada e FGTS.</strong> Em geral, o financiamento cobre até 80% do valor do imóvel, e o FGTS pode ajudar na entrada, dentro das regras do fundo.</li>
 <li><strong>Custos além do preço.</strong> ITBI, escritura e registro precisam entrar na conta desde o começo.</li>
 </ul>
-<p>Para ter uma ideia rápida do valor do imóvel e da parcela, use o <a href="/simulador-financiamento/">simulador de financiamento imobiliário</a> do site.</p>
+<p>Para ter uma ideia rápida do valor do imóvel e da parcela, use o <a href="/simulador-financiamento/">simulador de financiamento imobiliário</a> do site. Se a promessa de comprar a casa própria ficou para trás este ano, veja <a href="/blog/casa-propria-promessa-de-ano-novo/">o que ainda dá para fazer em dezembro</a>.</p>
 
 <h2>Conquistar por etapas: como funciona na prática</h2>
 <p>A maioria das pessoas não compra o imóvel definitivo de primeira. Conquista por etapas, e isso é uma estratégia, não um fracasso.</p>
@@ -528,7 +619,8 @@ def jsonld(p, site):
     return {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["titulo"], "description": p["resumo"],
             "image": [site + p["og"], site + p["capa"]], "datePublished": p["data"], "dateModified": p.get("atualizado", p["data"]),
             "author": AUTORA, "publisher": {"@type": "Organization", "name": "Manu Corretora", "logo": {"@type": "ImageObject", "url": site + "/logo-manu-g.png"}},
-            "mainEntityOfPage": f"{site}/blog/{p['slug']}/", "inLanguage": "pt-BR"}
+            "mainEntityOfPage": f"{site}/blog/{p['slug']}/", "inLanguage": "pt-BR",
+            "articleSection": p["kicker"], **({"keywords": ", ".join(p["keywords"])} if p.get("keywords") else {})}
 
 
 def faq_ld(p):
