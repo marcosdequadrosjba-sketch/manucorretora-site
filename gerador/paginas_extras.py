@@ -61,7 +61,7 @@ def sobre(e, wa_link, bairros_html="", posts=()):
 <div class="wrap">
   <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> › Sobre</nav>
   <div class="about-hero">
-    <img class="about-foto" src="/manu-sobre.jpg" alt="Manu Corretora, Emanoela Timóteo do Carmo, corretora de imóveis em Joaçaba (SC)" width="757" height="1009" loading="eager" fetchpriority="high">
+    <img class="about-foto" src="/manu-sobre-8.jpg" alt="Manu Corretora, Emanoela Timóteo do Carmo, corretora de imóveis em Joaçaba (SC)" width="757" height="1009" loading="eager" fetchpriority="high">
     <div class="inst">
       <span class="creci">CORRETORA DE IMÓVEIS · CRECI/SC 54977-F</span>
       <h1 style="font-size:clamp(1.9rem,3.6vw,2.7rem);margin-top:12px">Prazer, eu sou a Manu.</h1>
