@@ -82,6 +82,10 @@ CSS = """
 .blog-card div{padding:16px 18px 20px}
 .blog-card h2{font-size:1.15rem;line-height:1.3;margin:6px 0 8px}
 .blog-card p{color:var(--muted);font-size:.94rem;margin:0}
+.leia{margin:40px 0 10px;border-top:1px solid var(--line);padding-top:26px}
+.leia h2{font-size:1.4rem;margin:0}
+.leia .blog-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;padding-top:16px}
+.blog-card h3{font-size:1.02rem;line-height:1.3;margin:6px 0 0}
 /* motivos numerados, citação, checklist, quadro do simulador e perguntas frequentes */
 .motivo{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 16px;border:1px solid var(--line);border-radius:18px;padding:20px 22px 6px;margin:16px 0;background:var(--bg)}
 .motivo .mn{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--brand);color:var(--accent-hi);font-family:var(--display);font-weight:700;font-size:1.2rem}
@@ -108,6 +112,201 @@ CSS = """
 CREDITO_JBA = 'Joaçaba (SC). Foto: Suhaibharraka, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/w/index.php?curid=133214067" target="_blank" rel="noopener">Wikimedia Commons</a>'
 
 POSTS = [
+    {
+        "slug": "itbi-joacaba",
+        "titulo": "ITBI em Joaçaba: quanto custa, quem paga e como pagar menos no financiamento",
+        "titulo_seo": "ITBI em Joaçaba (SC): alíquota, cálculo e como pagar | Manu Corretora",
+        "resumo": "Em Joaçaba, o ITBI é de 2% do valor do imóvel e cai para 1% na parte financiada pelo Sistema Financeiro da Habitação. Veja quem paga, quando pagar, um exemplo em reais e o passo a passo na Prefeitura e no cartório.",
+        "lead": "O ITBI é o imposto que você paga à Prefeitura para passar o imóvel para o seu nome, e costuma ser o maior custo da compra depois da entrada. Veja quanto ele custa em Joaçaba, como ele fica mais barato no financiamento e o que fazer para não atrasar a escritura.",
+        "kicker": "Custos da compra",
+        "data": "2026-12-18",
+        "data_br": "18 de dezembro de 2026",
+        "capa": "/blog/img/itbi-joacaba.jpg",
+        "capa_alt": "ITBI em Joaçaba: 2% do valor do imóvel na compra à vista e 1% na parte financiada pelo SFH. Artigo da Manu, corretora de imóveis em Joaçaba",
+        "og": "/blog/img/itbi-joacaba-og.jpg",
+        "leitura": "6 min de leitura",
+        "keywords": ["ITBI Joaçaba", "ITBI", "imposto de transmissão", "custos para comprar imóvel", "escritura", "registro de imóvel", "financiamento imobiliário", "SFH", "comprar casa em Joaçaba", "comprar apartamento em Joaçaba"],
+        "cta_titulo": "Quer saber quanto vai gastar, do ITBI ao registro?",
+        "cta_texto": "Me chame. Monto com você a conta completa da compra, com entrada, financiamento, ITBI e cartório, antes de você fechar negócio.",
+        "corpo": """
+<div class="tldr"><strong>Resposta curta</strong><p>Em Joaçaba, o ITBI é de <strong>2%</strong> do valor do imóvel. Quando a compra é financiada pelo Sistema Financeiro da Habitação (SFH), a parte financiada paga só <strong>1%</strong>, e a entrada, o FGTS e os recursos próprios pagam 2%. Quem paga é o comprador, e a guia precisa estar quitada antes da escritura.</p></div>
+
+<h2>O que é o ITBI</h2>
+<p>ITBI é o Imposto sobre a Transmissão de Bens Imóveis. É um imposto municipal, cobrado toda vez que um imóvel muda de dono por compra e venda, permuta ou cessão de direitos. Sem ele pago, o cartório não lavra a escritura e o Registro de Imóveis não passa o imóvel para o seu nome.</p>
+<p>Em Joaçaba, as regras estão no Código Tributário do Município (Lei Complementar nº 31/1997), nos artigos 93 a 107, com as mudanças feitas depois por outras leis complementares.</p>
+
+<h2>Qual é a alíquota do ITBI em Joaçaba</h2>
+<div class="tbl"><table>
+<thead><tr><th>Tipo de compra</th><th class="n">Alíquota</th></tr></thead>
+<tbody>
+<tr><td>Compra à vista ou com recursos próprios</td><td class="n">2%</td></tr>
+<tr><td>Financiamento pelo SFH: parte financiada pelo banco</td><td class="n">1%</td></tr>
+<tr><td>Financiamento pelo SFH: entrada, poupança, FGTS e recursos próprios</td><td class="n">2%</td></tr>
+<tr><td>Primeiro comprador de imóvel do Sistema Municipal de Habitação</td><td class="n">0,5%</td></tr>
+</tbody></table></div>
+<p>As alíquotas estão no art. 97 do Código Tributário de Joaçaba. A regra dos recursos próprios a 2% veio com a Lei Complementar nº 377/2018, e a alíquota de 0,5% do programa habitacional do Município, com a Lei Complementar nº 281/2014.</p>
+<p class="note">Herval d'Oeste e Luzerna têm leis próprias, com alíquotas e regras que podem ser diferentes. Se o imóvel fica nessas cidades, a conta é feita com a lei de lá.</p>
+
+<h2>Exemplo: quanto custa o ITBI de um imóvel de R$ 400 mil</h2>
+<ul class="cards2">
+<li><strong>À vista</strong><span>2% de R$ 400.000 = <b>R$ 8.000</b> de ITBI.</span></li>
+<li><strong>Financiado pelo SFH</strong><span>R$ 80.000 de entrada e FGTS × 2% = R$ 1.600<br>R$ 320.000 financiados × 1% = R$ 3.200<br>Total: <b>R$ 4.800</b> de ITBI.</span></li>
+</ul>
+<p>No exemplo, o financiamento pelo SFH reduz o imposto em <strong>R$ 3.200</strong>. É um valor que vale colocar na conta quando você compara pagar à vista com financiar. Para ver a parcela no seu caso, use o <a href="/simulador-financiamento/">simulador de financiamento</a>.</p>
+<p>O cálculo usa o valor do imóvel na transmissão, que a Prefeitura confere. Por isso, o valor da guia pode ser um pouco diferente do preço anunciado.</p>
+
+<h2>Sobre qual valor o ITBI é calculado</h2>
+<p>A base de cálculo é o valor venal do imóvel no momento da transmissão, segundo a estimativa da Prefeitura. Se o comprador não concordar com o valor, a lei prevê uma avaliação contraditória.</p>
+<p>Em 2022, o Superior Tribunal de Justiça decidiu, no Tema 1113, que a base do ITBI é o valor do imóvel em condições normais de mercado, que o valor declarado pelo comprador presume-se verdadeiro e que o Município não pode fixar a base de cálculo de antemão com um valor de referência definido só por ele. Se a avaliação da Prefeitura ficar muito acima do valor real da compra, vale conversar com o setor de tributos e, se for o caso, com um advogado.</p>
+
+<h2>Quem paga o ITBI: comprador ou vendedor?</h2>
+<p>Pela lei de Joaçaba, quem paga é o <strong>comprador</strong>. Na cessão de direitos de um compromisso de compra e venda, paga quem cede os direitos, e na permuta cada parte paga sobre o imóvel que recebe. Nada impede que comprador e vendedor combinem outra divisão no contrato, mas, para a Prefeitura, o responsável continua sendo o comprador.</p>
+
+<h2>Quando pagar o ITBI</h2>
+<p>Quando a compra é feita por escritura pública, o imposto deve ser pago <strong>antes</strong> da escritura. Quando é feita por instrumento particular, o prazo é de 30 dias da data do contrato.</p>
+<p>No financiamento bancário, o contrato do banco tem força de escritura pública e vai direto para o Registro de Imóveis. Mesmo assim, o banco e o cartório pedem a guia do ITBI paga antes do registro.</p>
+
+<h2>Passo a passo do ITBI em Joaçaba</h2>
+<ol class="steps2">
+<li><strong>Confira o cadastro do imóvel na Prefeitura</strong><span>A Prefeitura pede que o cadastro de IPTU esteja certo antes do ITBI. Se a área construída ou outro dado estiver errado, procure o setor de IPTU primeiro.</span></li>
+<li><strong>Peça a matrícula atualizada</strong><span>A certidão de matrícula é pedida no Registro de Imóveis e mostra quem é o dono e se há dívidas ou ônus sobre o imóvel.</span></li>
+<li><strong>Faça o pedido do ITBI</strong><span>Na compra à vista, o próprio Tabelionato de Notas faz o cadastro no sistema ITBI Web da Prefeitura. Em imóvel financiado, com obra em andamento, rural ou em área de preservação, o pedido é feito por processo protocolado na Prefeitura.</span></li>
+<li><strong>Envie os documentos</strong><span>A matrícula atualizada e os demais documentos vão em formato digital para o e-mail itbi@joacaba.sc.gov.br, depois que a solicitação é gravada.</span></li>
+<li><strong>Pague a guia</strong><span>Com a avaliação feita, a Prefeitura emite a guia. Pago o imposto, o cartório lavra a escritura ou o banco segue para o registro.</span></li>
+<li><strong>Registre o imóvel</strong><span>O imóvel só é seu de fato depois do registro na matrícula, no Registro de Imóveis.</span></li>
+</ol>
+<p>Dúvidas sobre o cálculo ou o andamento podem ser tiradas com a Fiscalização de Tributos da Prefeitura de Joaçaba, pelo telefone (49) 3527-8864.</p>
+
+<h2>Outros custos da compra, além do ITBI</h2>
+<ul class="check">
+<li>Escritura pública no Tabelionato de Notas, na compra à vista;</li>
+<li>Registro no Registro de Imóveis, que é o que passa o imóvel para o seu nome;</li>
+<li>Certidões do imóvel e do vendedor;</li>
+<li>No financiamento: tarifa de avaliação do imóvel e despesas do contrato, que variam de banco para banco.</li>
+</ul>
+<p>Os valores de cartório seguem tabelas do Estado e crescem conforme o valor do imóvel. Alguns bancos permitem incluir parte dessas despesas no financiamento, por isso vale perguntar na hora da simulação. Um bom costume é reservar algo em torno de 3% a 5% do valor do imóvel para os custos da compra, além da entrada.</p>
+<p>Se você quer ter uma ideia dos preços na cidade, veja também <a href="/blog/preco-de-imoveis-em-joacaba/">quanto custa uma casa ou um apartamento em Joaçaba</a>.</p>
+
+<h2>Como eu te ajudo nessa etapa</h2>
+<p>A burocracia do ITBI, da escritura e do registro é a parte que mais assusta quem está comprando o primeiro imóvel. No meu atendimento, eu acompanho cada etapa com você: confiro a matrícula, organizo os documentos, faço a ponte com o cartório e com o correspondente bancário e te aviso de cada custo antes, para não ter surpresa no fim.</p>
+<p class="note">Este artigo é informativo e não substitui a orientação de um advogado ou do setor de tributos da Prefeitura. As regras citadas são as do Código Tributário de Joaçaba em dezembro de 2026.</p>
+""",
+        "faq": [
+            ("Qual é a alíquota do ITBI em Joaçaba?", "É de 2% do valor do imóvel. Na compra financiada pelo Sistema Financeiro da Habitação, a parte financiada paga 1% e a entrada, o FGTS e os recursos próprios pagam 2%. O primeiro comprador de imóvel do Sistema Municipal de Habitação paga 0,5%."),
+            ("Quem paga o ITBI, o comprador ou o vendedor?", "Pela lei de Joaçaba, o comprador. Na cessão de direitos, paga quem cede, e na permuta cada parte paga sobre o imóvel que recebe."),
+            ("Quando o ITBI deve ser pago?", "Antes da escritura pública. Em compra por instrumento particular, o prazo é de 30 dias da data do contrato. No financiamento, o banco e o cartório pedem a guia paga antes do registro."),
+            ("Quanto custa o ITBI de um imóvel de R$ 400 mil em Joaçaba?", "À vista, R$ 8 mil. Financiado pelo SFH com R$ 80 mil de entrada e R$ 320 mil financiados, R$ 4.800: R$ 1.600 sobre a entrada e R$ 3.200 sobre a parte financiada."),
+            ("Como emitir a guia do ITBI em Joaçaba?", "Na compra à vista, o Tabelionato de Notas faz o pedido no sistema ITBI Web da Prefeitura. Em imóvel financiado, com obra em andamento, rural ou em área de preservação, o pedido é feito por processo protocolado na Prefeitura. Os documentos vão para o e-mail itbi@joacaba.sc.gov.br."),
+            ("O ITBI pode ser calculado sobre um valor maior que o da compra?", "A Prefeitura avalia o imóvel, mas o STJ decidiu, no Tema 1113, que a base é o valor de mercado, que o valor declarado presume-se verdadeiro e que o Município não pode usar um valor de referência fixado só por ele. Se discordar da avaliação, peça a revisão no setor de tributos."),
+        ],
+        "fontes": [
+            ("Código Tributário de Joaçaba (Lei Complementar nº 31/1997), arts. 93 a 107, versão compilada (Leis.org)", "https://leis.org/municipais/sc/joacaba/lei/lei-complementar/1997/31/lei-complementar-n-31-1997-dispoe-sobre-o-sistema-tributario-municipal-e-institui-normas-gerais-de-direito-tributario-aplicavel-ao-municipio-revogando-a-lei-n-1287"),
+            ("Prefeitura de Joaçaba: ITBI Web, carta de serviços", "https://joacaba.sc.gov.br/cartaservicos/detalhe-itbi-web2/"),
+            ("IRIB: STJ define base de cálculo para cobrança de ITBI (Tema 1113)", "https://www.irib.org.br/stj-define-base-de-calculo-para-cobranca-de-itbi/"),
+            ("Colégio Notarial do Brasil (SP): base de cálculo do ITBI é o valor do imóvel em condições normais de mercado", "https://cnbsp.org.br/2022/03/10/stj-base-de-calculo-do-itbi-e-o-valor-do-imovel-transmitido-em-condicoes-normais-de-mercado-define-primeira-secao/"),
+        ],
+    },
+    {
+        "slug": "juntar-entrada-maior-ou-comprar-imovel-agora",
+        "titulo": "Juntar uma entrada maior ou comprar o imóvel agora? Faça as contas antes de esperar",
+        "titulo_seo": "Juntar entrada maior ou comprar imóvel agora? | Manu Corretora Joaçaba",
+        "resumo": "Esperar para juntar uma entrada maior parece uma boa ideia, mas quase sempre o imóvel valoriza mais do que se consegue guardar. Veja a conta em reais, quando vale esperar e como comprar casa, apartamento ou terreno em Joaçaba com a entrada que você já tem.",
+        "lead": "Guardar dinheiro por mais um ano para dar uma entrada maior parece prudente. Mas, enquanto a poupança cresce, o preço do imóvel e o aluguel também sobem. Veja a conta em reais, quando faz sentido esperar e como começar com a entrada que você já tem, em Joaçaba e região.",
+        "kicker": "Financiamento",
+        "data": "2026-12-18",
+        "data_br": "18 de dezembro de 2026",
+        "capa": "/blog/img/juntar-entrada-maior-ou-comprar-imovel-agora.jpg",
+        "capa_alt": "Juntar uma entrada maior ou comprar o imóvel agora? Em um ano você guarda cerca de R$ 12 mil e o imóvel sobe cerca de R$ 23 mil. Artigo da Manu, corretora de imóveis em Joaçaba",
+        "og": "/blog/img/juntar-entrada-maior-ou-comprar-imovel-agora-og.jpg",
+        "leitura": "7 min de leitura",
+        "keywords": ["entrada do imóvel", "juntar entrada", "financiamento imobiliário", "primeiro imóvel", "casa própria", "comprar apartamento em Joaçaba", "comprar casa em Joaçaba", "terreno", "investimento imobiliário", "FGTS"],
+        "cta_titulo": "Posso fazer uma simulação e entender o seu momento. Que tal?",
+        "cta_texto": "Me chame: com a sua renda, a entrada e o FGTS, eu te mostro o que já cabe no seu bolso em Joaçaba, Herval d'Oeste e Luzerna.",
+        "corpo": """
+<div class="tldr"><strong>Resposta curta</strong><p>Na maioria dos casos, esperar para juntar uma entrada maior sai mais caro do que comprar antes. Quem guarda R$ 1.000 por mês junta cerca de R$ 12,5 mil em um ano, enquanto um imóvel de R$ 350 mil, valorizando no ritmo de 2025, sobe cerca de R$ 23 mil, e o aluguel continua sendo pago. Vale esperar quando você ainda não tem reserva de emergência ou quando a parcela não cabe na renda. Nos outros casos, a entrada que você já tem, somada ao FGTS, pode ser suficiente para começar.</p></div>
+
+<p>Esperar para juntar uma entrada maior parece ser uma boa ideia. A lógica é simples: com mais dinheiro na entrada, você financia menos, paga menos juros e tem uma parcela menor. O problema é que essa conta costuma esquecer que o preço do imóvel não fica parado enquanto você guarda. Quase sempre, o imóvel irá valorizar mais do que se pode guardar.</p>
+
+<h2>Por que juntar uma entrada maior parece a melhor escolha</h2>
+<p>Não é um raciocínio errado. Uma entrada maior traz vantagens reais no financiamento imobiliário:</p>
+<ul class="check">
+<li><strong>Parcela menor</strong>, porque o valor financiado é menor.</li>
+<li><strong>Menos juros no total</strong>, já que os juros incidem sobre o saldo devedor.</li>
+<li><strong>Aprovação de crédito mais fácil</strong>, porque a parcela compromete uma fatia menor da renda.</li>
+</ul>
+<p>O que muda o resultado é o tempo. Cada mês de espera tem um custo, e ele aparece em três lugares ao mesmo tempo: no preço do imóvel, no valor da entrada exigida e no aluguel.</p>
+
+<h2>A conta em reais: quanto você guarda e quanto o imóvel sobe</h2>
+<p>Comparar a taxa da poupança com a valorização dos imóveis engana, porque as duas incidem sobre valores muito diferentes. A poupança rende sobre o que você já guardou; a valorização incide sobre o preço inteiro do imóvel. Veja um exemplo de um ano de espera:</p>
+<div class="tbl"><table>
+<thead><tr><th>Em 12 meses de espera</th><th class="n">Valor</th></tr></thead>
+<tbody>
+<tr><td>Você guarda R$ 1.000 por mês, com rendimento da poupança</td><td class="n">+ R$ 12,5 mil</td></tr>
+<tr><td>Um imóvel de R$ 350 mil sobe 6,52%, o ritmo de 2025 no FipeZap</td><td class="n up">+ R$ 22,8 mil</td></tr>
+<tr><td>A entrada de 20% desse imóvel aumenta</td><td class="n up">+ R$ 4,6 mil</td></tr>
+<tr><td>Aluguel de R$ 1.500 por mês, que não volta</td><td class="n up">− R$ 18 mil</td></tr>
+</tbody></table></div>
+<p class="note">Exemplo ilustrativo. A poupança rende 0,5% ao mês mais a TR quando a Selic está acima de 8,5% ao ano. A valorização real varia por cidade, bairro e tipo de imóvel.</p>
+<div class="callout"><b>R$ 12,5 mil</b><p>é o que a pessoa do exemplo juntou em um ano. No mesmo período, o imóvel ficou R$ 22,8 mil mais caro e o aluguel levou R$ 18 mil. A entrada maior chegou, mas o imóvel ficou mais longe.</p></div>
+<p>E o aluguel não para de subir: o índice de aluguel residencial do FipeZap acumulou alta de 8,64% em 12 meses até novembro de 2026. Quem espera paga, todo mês, para morar em um imóvel que é de outra pessoa.</p>
+
+<h2>Quanto de entrada você precisa para comprar um imóvel?</h2>
+<p>Muita gente acha que precisa de 30% ou 40% do valor do imóvel para começar. Em geral, os bancos financiam de 70% a 80% do valor no financiamento imobiliário tradicional, conforme o banco e a linha de crédito. Em um imóvel de R$ 350 mil, isso significa uma entrada de R$ 70 mil a R$ 105 mil, que pode vir de mais de um lugar:</p>
+<ul class="cards2">
+<li><strong>Dinheiro guardado</strong><span>O que você já juntou, sem mexer na reserva de emergência.</span></li>
+<li><strong>FGTS</strong><span>O saldo do FGTS pode compor a entrada de um imóvel residencial, dentro das regras do fundo.</span></li>
+<li><strong>Minha Casa Minha Vida</strong><span>Para famílias com renda de até R$ 13 mil, com juros menores e, nas faixas mais baixas, subsídio que reduz a entrada.</span></li>
+<li><strong>Renda somada</strong><span>Casal ou familiares podem compor renda e aumentar o valor que o banco aprova.</span></li>
+</ul>
+<p>Somando tudo, muita gente descobre que a entrada que já tem é suficiente para um imóvel menor ou em outro bairro, que pode ser o primeiro imóvel e virar a entrada do próximo. Falo mais disso em <a href="/blog/primeiro-imovel-esperar-momento-perfeito/">primeiro imóvel: esperar o momento perfeito custa caro</a>.</p>
+
+<h2>Faça a sua simulação</h2>
+<p>A melhor forma de sair da dúvida é colocar os seus números na conta. No simulador do site você informa a renda, a entrada e o FGTS e vê o valor do imóvel que cabe no seu bolso e a parcela estimada.</p>
+<div class="simu"><div><strong>Quanto você pode financiar com a entrada que já tem?</strong><p>O <a href="/simulador-financiamento/">simulador de financiamento imobiliário</a> é gratuito e mostra a parcela nos sistemas SAC e Price, comparando Caixa, Banco do Brasil, Santander, Bradesco, Itaú e cooperativas.</p></div><a class="btn btn-accent" href="/simulador-financiamento/">Simular financiamento</a></div>
+
+<h2>Quando vale a pena esperar para juntar mais</h2>
+<p>Esperar nem sempre é um erro. Faz sentido adiar a compra do imóvel quando:</p>
+<ul>
+<li><strong>Você ainda não tem reserva de emergência.</strong> A entrada não deve sair do dinheiro que segura imprevistos.</li>
+<li><strong>A parcela não cabe na renda.</strong> Os bancos costumam limitar a parcela a cerca de 30% da renda familiar, e é bom ficar com folga.</li>
+<li><strong>Você tem dívidas caras</strong>, como cartão de crédito ou cheque especial, que custam mais do que qualquer valorização.</li>
+<li><strong>Os custos da compra não estão cobertos.</strong> ITBI, escritura e registro em cartório quase nunca entram no financiamento.</li>
+<li><strong>Você pode mudar de cidade em breve.</strong></li>
+</ul>
+<p>Fora dessas situações, a pergunta deixa de ser “quanto mais eu preciso juntar?” e passa a ser “qual imóvel já cabe no meu momento?”. Veja também <a href="/blog/vale-a-pena-comprar-imovel-agora/">vale a pena comprar imóvel agora ou esperar?</a></p>
+
+<blockquote>Esperar para juntar uma entrada maior parece uma boa ideia. Mas, quase sempre, o imóvel irá valorizar mais do que se pode guardar.</blockquote>
+
+<h2>Casa, apartamento ou terreno: o que a sua entrada já compra em Joaçaba</h2>
+<p>Os preços em Joaçaba, Herval d'Oeste e Luzerna variam muito de um bairro para outro, e é justamente aí que a entrada que você já tem pode render mais:</p>
+<ul class="cards2">
+<li><strong>Apartamento</strong><span>Costuma ter preço de entrada mais baixo nos bairros centrais e boa procura para aluguel, o que também serve a quem pensa em investimento imobiliário. Veja os <a href="/apartamentos-a-venda/">apartamentos à venda</a>.</span></li>
+<li><strong>Casa</strong><span>Mais espaço e quintal, muitas vezes com preço menor em bairros em desenvolvimento. Veja as <a href="/casas-a-venda/">casas à venda</a>.</span></li>
+<li><strong>Terreno</strong><span>Exige menos entrada hoje e permite construir por etapas. Veja os <a href="/terrenos-a-venda/">terrenos à venda</a>.</span></li>
+<li><strong>Cidades vizinhas</strong><span>Preços diferentes e acesso rápido a Joaçaba: <a href="/imoveis-em-herval-doeste/">imóveis em Herval d'Oeste</a> e <a href="/imoveis-em-luzerna/">em Luzerna</a>.</span></li>
+</ul>
+<p>Para comparar valores, veja <a href="/blog/preco-de-imoveis-em-joacaba/">quanto custa uma casa ou um apartamento em Joaçaba</a>, com faixas de preço atualizadas.</p>
+
+<h2>Uma simulação com a corretora antes de decidir</h2>
+<p>Posso fazer uma simulação e entender melhor o seu momento atual. Como corretora de imóveis em Joaçaba, eu olho a sua renda, a entrada, o FGTS e os seus planos, mostro os imóveis que já cabem nesse orçamento e acompanho a negociação, o financiamento e a documentação até a entrega das chaves, em Joaçaba, Herval d'Oeste, Luzerna e região.</p>
+<p>Quer ver o que está disponível agora? Confira os <a href="/imoveis-em-joacaba/">imóveis à venda em Joaçaba</a>.</p>
+""",
+        "faq": [
+            ("Vale a pena esperar para juntar uma entrada maior?", "Na maioria dos casos, não. Em um ano, quem guarda R$ 1.000 por mês junta cerca de R$ 12,5 mil, enquanto um imóvel de R$ 350 mil, valorizando 6,52% como em 2025 no Índice FipeZap, sobe cerca de R$ 22,8 mil. Vale esperar se você não tem reserva de emergência, tem dívidas caras ou a parcela não cabe na renda."),
+            ("Quanto de entrada preciso para financiar um imóvel?", "Em geral, os bancos financiam de 70% a 80% do valor do imóvel no financiamento tradicional, então a entrada fica entre 20% e 30%. Dinheiro guardado, FGTS e, no Minha Casa Minha Vida, o subsídio podem compor esse valor."),
+            ("Posso usar o FGTS na entrada do imóvel?", "Sim, dentro das regras do fundo: em geral, é preciso somar três anos de trabalho com carteira assinada, não ter outro imóvel residencial na cidade onde mora ou trabalha e não ter financiamento ativo pelo Sistema Financeiro da Habitação."),
+            ("Uma entrada maior diminui a parcela do financiamento?", "Sim. Com uma entrada maior, o valor financiado e os juros diminuem. Mas, enquanto você junta, o preço do imóvel e o aluguel também sobem, por isso é importante simular as duas situações antes de decidir."),
+            ("Como saber quanto posso financiar em Joaçaba?", "Use o simulador de financiamento do site da Manu, informando a renda, a entrada e o FGTS. Para uma análise completa, a Manu, corretora de imóveis em Joaçaba (CRECI/SC 54977 F), faz a simulação com você e mostra os imóveis que cabem no seu orçamento."),
+        ],
+        "fontes": [
+            ("Preços de imóveis sobem 6,52% em 2025, mostra FipeZAP (InfoMoney)", "https://www.infomoney.com.br/?p=3162261"),
+            ("Aluguel residencial sobe 8,64% em 12 meses e perde força em novembro (BP Money)", "https://bpmoney.com.br/economia/aluguel-residencial-sobe-864-12-meses-perde-forca-novembro/"),
+            ("Preço de imóveis residenciais volta a desacelerar em novembro, diz FipeZap (Portas)", "https://portas.com.br/noticias/preco-de-imoveis-residenciais-volta-a-desacelerar-em-novembro-e-indica-alta-anual-menor-do-que-em-2025-diz-fipezap/"),
+            ("Regra de rendimento da poupança (calculacentro, dados do Banco Central)", "https://calculacentro.com/indices/poupanca"),
+            ("Caixa: perguntas frequentes sobre novos financiamentos habitacionais", "https://www.caixa.gov.br/voce/habitacao/perguntas-frequentes-novos-financiamentos/Paginas/default.aspx"),
+            ("Faixa 4 do Minha Casa Minha Vida (MySide)", "https://myside.com.br/guia-imoveis/faixa-4-minha-casa-minha-vida"),
+        ],
+    },
     {
         "slug": "casa-propria-promessa-de-ano-novo",
         "titulo": "Prometeu comprar a casa própria este ano? Ainda há tempo de começar",
@@ -599,7 +798,18 @@ def artigo(p, e, wa_link, site):
       <div class="acts"><a class="btn btn-accent" href="{e(wa_link)}" target="_blank" rel="noopener">Falar com a Manu</a><a class="btn btn-line" href="/simulador-financiamento/" style="color:#fff;border-color:rgba(255,255,255,.5)">Simular financiamento</a></div></div>
     <div class="post-src"><strong>Fontes</strong><ul>{fontes}</ul></div>
   </article>
+  {leia_tambem(p, e)}
 </div>'''
+
+
+def leia_tambem(p, e, n=3):
+    """Links para outros artigos no fim de cada post (ligação interna, boa para o Google e para o leitor)."""
+    outros = [o for o in POSTS if o["slug"] != p["slug"]][:n]
+    if not outros:
+        return ""
+    cards = "".join(f'''<a class="blog-card" href="/blog/{o["slug"]}/"><img src="{e(o["capa"])}" alt="" width="1920" height="1080" loading="lazy">
+<div><span class="post-kicker">{e(o["kicker"])}</span><h3>{e(o["titulo"])}</h3></div></a>''' for o in outros)
+    return f'<section class="leia" aria-label="Leia também"><h2>Leia também</h2><div class="blog-grid">{cards}</div></section>'
 
 
 def lista(e):
