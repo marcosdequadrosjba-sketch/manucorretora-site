@@ -35,7 +35,7 @@ CSS = """
 .why li{display:flex;gap:12px;align-items:flex-start;color:var(--muted)}
 .why li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--accent-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238A6A2E' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
 .why strong{color:var(--ink)}
-.about-hero img.about-foto{aspect-ratio:3/4;object-position:50% 12%;max-height:560px;box-shadow:var(--shadow)}
+.about-hero img.about-foto{aspect-ratio:3/4;object-position:50% 30%;max-height:560px;box-shadow:var(--shadow)}
 @media (max-width:760px){.about-hero img.about-foto{max-width:340px;aspect-ratio:3/4}}
 .svc li{background:var(--bg);border:1px solid var(--line)}
 .svc li strong a{color:var(--ink);text-decoration:none}
@@ -61,7 +61,7 @@ def sobre(e, wa_link, bairros_html="", posts=()):
 <div class="wrap">
   <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> › Sobre</nav>
   <div class="about-hero">
-    <img class="about-foto" src="/manu-sobre.jpg" alt="Manu Corretora, Emanoela Timóteo do Carmo, corretora de imóveis em Joaçaba (SC)" width="864" height="1152" loading="eager" fetchpriority="high">
+    <img class="about-foto" src="/manu-sobre.jpg" alt="Manu Corretora, Emanoela Timóteo do Carmo, corretora de imóveis em Joaçaba (SC)" width="757" height="1009" loading="eager" fetchpriority="high">
     <div class="inst">
       <span class="creci">CORRETORA DE IMÓVEIS · CRECI/SC 54977-F</span>
       <h1 style="font-size:clamp(1.9rem,3.6vw,2.7rem);margin-top:12px">Prazer, eu sou a Manu.</h1>
