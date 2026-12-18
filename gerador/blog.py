@@ -215,6 +215,7 @@ POSTS = [
         "kicker": "Financiamento",
         "data": "2026-12-18",
         "data_br": "18 de dezembro de 2026",
+        "atualizado": "2026-12-18",
         "capa": "/blog/img/juntar-entrada-maior-ou-comprar-imovel-agora.jpg",
         "capa_alt": "Juntar uma entrada maior ou comprar o imóvel agora? Em um ano você guarda cerca de R$ 12 mil e o imóvel sobe cerca de R$ 23 mil. Artigo da Manu, corretora de imóveis em Joaçaba",
         "og": "/blog/img/juntar-entrada-maior-ou-comprar-imovel-agora-og.jpg",
@@ -270,7 +271,7 @@ POSTS = [
 <li><strong>Você ainda não tem reserva de emergência.</strong> A entrada não deve sair do dinheiro que segura imprevistos.</li>
 <li><strong>A parcela não cabe na renda.</strong> Os bancos costumam limitar a parcela a cerca de 30% da renda familiar, e é bom ficar com folga.</li>
 <li><strong>Você tem dívidas caras</strong>, como cartão de crédito ou cheque especial, que custam mais do que qualquer valorização.</li>
-<li><strong>Os custos da compra não estão cobertos.</strong> ITBI, escritura e registro em cartório quase nunca entram no financiamento.</li>
+<li><strong>Os custos da compra não estão cobertos.</strong> ITBI, escritura e registro em cartório quase nunca entram no financiamento. Veja <a href="/blog/itbi-joacaba/">quanto custa o ITBI em Joaçaba</a>.</li>
 <li><strong>Você pode mudar de cidade em breve.</strong></li>
 </ul>
 <p>Fora dessas situações, a pergunta deixa de ser “quanto mais eu preciso juntar?” e passa a ser “qual imóvel já cabe no meu momento?”. Veja também <a href="/blog/vale-a-pena-comprar-imovel-agora/">vale a pena comprar imóvel agora ou esperar?</a></p>
@@ -292,6 +293,7 @@ POSTS = [
 <p>Quer ver o que está disponível agora? Confira os <a href="/imoveis-em-joacaba/">imóveis à venda em Joaçaba</a>.</p>
 """,
         "faq": [
+            ('Comprar imóvel na planta exige uma entrada menor?', 'Em geral, sim: na compra na planta, a construtora costuma parcelar a entrada durante a obra, e o financiamento começa na entrega das chaves. Antes de assinar, confira na matrícula o registro da incorporação e o prazo de entrega no contrato. A Manu, corretora de imóveis em Joaçaba, ajuda a comparar imóveis na planta e prontos.'),
             ("Vale a pena esperar para juntar uma entrada maior?", "Na maioria dos casos, não. Em um ano, quem guarda R$ 1.000 por mês junta cerca de R$ 12,5 mil, enquanto um imóvel de R$ 350 mil, valorizando 6,52% como em 2025 no Índice FipeZap, sobe cerca de R$ 22,8 mil. Vale esperar se você não tem reserva de emergência, tem dívidas caras ou a parcela não cabe na renda."),
             ("Quanto de entrada preciso para financiar um imóvel?", "Em geral, os bancos financiam de 70% a 80% do valor do imóvel no financiamento tradicional, então a entrada fica entre 20% e 30%. Dinheiro guardado, FGTS e, no Minha Casa Minha Vida, o subsídio podem compor esse valor."),
             ("Posso usar o FGTS na entrada do imóvel?", "Sim, dentro das regras do fundo: em geral, é preciso somar três anos de trabalho com carteira assinada, não ter outro imóvel residencial na cidade onde mora ou trabalha e não ter financiamento ativo pelo Sistema Financeiro da Habitação."),
@@ -316,6 +318,7 @@ POSTS = [
         "kicker": "Primeiro imóvel",
         "data": "2026-12-11",
         "data_br": "11 de dezembro de 2026",
+        "atualizado": "2026-12-18",
         "capa": "/blog/img/casa-propria-promessa-de-ano-novo.jpg",
         "capa_alt": "Casa própria: ainda há tempo de começar. Artigo da Manu, corretora de imóveis em Joaçaba",
         "og": "/blog/img/casa-propria-promessa-de-ano-novo-og.jpg",
@@ -343,7 +346,7 @@ POSTS = [
 <li><strong>Descubra quanto você pode financiar</strong><span>Com a renda familiar, a entrada e o FGTS, você já tem uma faixa de preço realista. Os bancos costumam limitar a parcela a cerca de 30% da renda.</span></li>
 <li><strong>Organize documentos e FGTS</strong><span>Documento com foto, comprovantes de renda e de estado civil e o extrato do FGTS. Com isso em mãos, a análise de crédito anda mais rápido.</span></li>
 <li><strong>Escolha o tipo de imóvel e os bairros</strong><span>Casa, apartamento ou terreno? Pense na rotina de trabalho e escola, na garagem e no espaço que a família vai precisar nos próximos anos.</span></li>
-<li><strong>Visite e compare imóveis parecidos</strong><span>Compare imóveis do mesmo tipo e no mesmo bairro, confira a matrícula e o estado de conservação. É isso que mostra se o preço é justo.</span></li>
+<li><strong>Visite e compare imóveis parecidos</strong><span>Compare imóveis do mesmo tipo e no mesmo bairro, confira a matrícula e o estado de conservação. Imóvel sem escritura, com construção não averbada ou de herança ainda em inventário exige cuidado: o banco só financia com a documentação regularizada.</span></li>
 <li><strong>Peça a aprovação de crédito</strong><span>Com o imóvel escolhido, o banco faz a análise e a avaliação. Depois vêm o contrato, a assinatura e o registro em cartório.</span></li>
 </ol>
 <p>Nem todo mundo vai fazer os cinco passos em dezembro, e tudo bem. Fazer os dois primeiros já muda o ponto de partida de 2027.</p>
@@ -371,7 +374,7 @@ POSTS = [
 <p class="note">As regras do FGTS e do Minha Casa Minha Vida mudam com frequência. Confirme as condições do seu caso no banco antes de fechar negócio.</p>
 
 <h2>Quanto tempo leva para comprar um imóvel financiado?</h2>
-<p>Depende da documentação, do imóvel e da fila do banco. Em geral, entre a escolha do imóvel e a assinatura do contrato, o processo leva de algumas semanas a dois ou três meses: análise de crédito, avaliação do imóvel pelo engenheiro do banco, análise jurídica, assinatura e registro em cartório. A assinatura do contrato na Caixa, por exemplo, é feita na agência.</p>
+<p>Depende da documentação, do imóvel e da fila do banco. Em geral, entre a escolha do imóvel e a assinatura do contrato, o processo leva de algumas semanas a dois ou três meses: análise de crédito, avaliação do imóvel pelo engenheiro do banco, análise jurídica, assinatura e registro em cartório. A assinatura do contrato na Caixa, por exemplo, é feita na agência. Antes do registro, é preciso pagar o ITBI: veja <a href="/blog/itbi-joacaba/">quanto custa o ITBI em Joaçaba</a>.</p>
 <p>Por isso começar em dezembro faz diferença: quem deixa para pensar no assunto depois das festas só começa a visitar em fevereiro. Quem começa agora pode estar com as chaves na mão no início de 2027.</p>
 
 <blockquote>Não se desconcentre. Ainda há tempo.</blockquote>
@@ -384,6 +387,7 @@ POSTS = [
 <p>Quer ver o que está disponível agora? Confira os <a href="/imoveis-em-joacaba/">imóveis à venda em Joaçaba</a>.</p>
 """,
         "faq": [
+            ('Posso financiar um imóvel sem escritura ou de herança em Joaçaba?', 'Só depois de regularizado. O banco exige a matrícula em ordem no Registro de Imóveis: imóvel sem escritura pode precisar de usucapião, e imóvel de herança depende do inventário concluído (ou de alvará judicial) e da concordância dos herdeiros. A Manu, corretora de imóveis em Joaçaba, confere a documentação antes da proposta.'),
             ("Ainda dá tempo de comprar a casa própria este ano?", "Dá para começar. Em dezembro você pode simular o financiamento, organizar documentos e FGTS e visitar imóveis. Como a compra financiada leva de algumas semanas a dois ou três meses até a assinatura, quem começa agora pode receber as chaves no início do ano seguinte."),
             ("Qual é o primeiro passo para comprar o primeiro imóvel?", "Descobrir quanto você pode financiar. Com a renda familiar, a entrada e o saldo do FGTS, o simulador de financiamento do site da Manu mostra uma estimativa do valor do imóvel e da parcela."),
             ("Posso usar o FGTS para comprar a casa própria?", "Sim, dentro das regras do fundo. Em geral, é preciso somar três anos de trabalho com carteira assinada, não ter outro imóvel residencial na cidade onde mora ou trabalha e não ter financiamento ativo pelo Sistema Financeiro da Habitação. Confirme as condições do seu caso no banco."),
@@ -407,6 +411,7 @@ POSTS = [
         "kicker": "Comprar imóvel",
         "data": "2026-11-27",
         "data_br": "27 de novembro de 2026",
+        "atualizado": "2026-12-18",
         "capa": "/blog/img/primeiro-imovel-esperar-momento-perfeito.jpg",
         "capa_alt": "Primeiro imóvel: esperar o momento perfeito custou mais de 19% desde 2024. Artigo da Manu, corretora de imóveis em Joaçaba",
         "og": "/blog/img/primeiro-imovel-esperar-momento-perfeito-og.jpg",
@@ -451,8 +456,8 @@ POSTS = [
 <ul class="check">
 <li><strong>Reserva de emergência separada da entrada.</strong> O dinheiro da entrada não deve ser o mesmo que segura imprevistos.</li>
 <li><strong>Parcela que cabe no mês.</strong> Os bancos costumam limitar a parcela do financiamento imobiliário a cerca de 30% da renda familiar.</li>
-<li><strong>Entrada e FGTS.</strong> Em geral, o financiamento cobre até 80% do valor do imóvel, e o FGTS pode ajudar na entrada, dentro das regras do fundo.</li>
-<li><strong>Custos além do preço.</strong> ITBI, escritura e registro precisam entrar na conta desde o começo.</li>
+<li><strong>Entrada, FGTS e Minha Casa Minha Vida.</strong> Em geral, o financiamento cobre até 80% do valor do imóvel, e o FGTS pode ajudar na entrada, dentro das regras do fundo. Para renda familiar de até R$ 13 mil, o Minha Casa Minha Vida tem juros menores.</li>
+<li><strong>Custos além do preço.</strong> ITBI, escritura e registro precisam entrar na conta desde o começo. Em Joaçaba, o ITBI é de 2%, e cai para 1% na parte financiada pelo SFH: veja <a href="/blog/itbi-joacaba/">como calcular o ITBI</a>.</li>
 </ul>
 <p>Para ter uma ideia rápida do valor do imóvel e da parcela, use o <a href="/simulador-financiamento/">simulador de financiamento imobiliário</a> do site. Se a promessa de comprar a casa própria ficou para trás este ano, veja <a href="/blog/casa-propria-promessa-de-ano-novo/">o que ainda dá para fazer em dezembro</a>.</p>
 
@@ -512,6 +517,7 @@ POSTS = [
         "kicker": "Mercado em Joaçaba",
         "data": "2026-11-24",
         "data_br": "24 de novembro de 2026",
+        "atualizado": "2026-12-18",
         "capa": "/blog/img/preco-de-imoveis-em-joacaba.jpg",
         "capa_alt": "Quanto custa uma casa ou um apartamento em Joaçaba em 2026? Artigo da Manu, corretora de imóveis em Joaçaba",
         "og": "/blog/img/preco-de-imoveis-em-joacaba-og.jpg",
@@ -543,7 +549,7 @@ POSTS = [
 <div class="simu"><div><strong>Descubra quanto você pode financiar</strong><p>O <a href="/simulador-financiamento/">simulador de financiamento imobiliário</a> é gratuito e mostra a parcela nos sistemas SAC e Price, comparando Caixa, Banco do Brasil, Santander, Bradesco, Itaú e cooperativas.</p></div><a class="btn btn-accent" href="/simulador-financiamento/">Simular financiamento</a></div>
 
 <h2>Quanto separar além do preço</h2>
-<p>Quem compra imóvel precisa reservar dinheiro para o ITBI (imposto municipal, com alíquota definida pela prefeitura de cada cidade), as taxas de escritura e registro em cartório e, no financiamento, a avaliação e as tarifas do banco. Esses custos quase nunca entram no financiamento. Veja mais em <a href="/blog/vale-a-pena-comprar-imovel-agora/">vale a pena comprar imóvel agora ou esperar?</a></p>
+<p>Quem compra imóvel precisa reservar dinheiro para o ITBI (imposto municipal, com alíquota definida pela prefeitura de cada cidade), as taxas de escritura e registro em cartório e, no financiamento, a avaliação e as tarifas do banco. Esses custos quase nunca entram no financiamento. Em Joaçaba, o ITBI é de 2% do valor do imóvel (1% na parte financiada pelo SFH): veja <a href="/blog/itbi-joacaba/">ITBI em Joaçaba: quanto custa e como pagar</a>.</p>
 
 <h2>Como saber se o preço é justo</h2>
 <ol class="steps2">
@@ -579,6 +585,7 @@ POSTS = [
         "kicker": "Comprar imóvel",
         "data": "2026-11-19",
         "data_br": "19 de novembro de 2026",
+        "atualizado": "2026-12-18",
         "capa": "/blog/img/visitou-imoveis-com-varios-corretores.jpg",
         "capa_alt": "Visitou imóveis com vários corretores e ainda não encontrou o que busca? Artigo da Manu, corretora de imóveis em Joaçaba",
         "og": "/blog/img/visitou-imoveis-com-varios-corretores-og.jpg",
@@ -663,7 +670,8 @@ POSTS = [
 <li>Certidões pessoais do vendedor (cíveis, trabalhistas e fiscais);</li>
 <li>Débitos de IPTU e, se houver, de condomínio;</li>
 <li>Regularidade da construção (habite-se e averbação da área construída);</li>
-<li>Custos da compra, como ITBI, escritura e registro. Veja mais em <a href="/blog/vale-a-pena-comprar-imovel-agora/">vale a pena comprar imóvel agora ou esperar?</a></li>
+<li>Se o imóvel é de herança, o andamento do inventário; se é na planta, o registro da incorporação;</li>
+<li>Custos da compra, como ITBI, escritura e registro. Veja <a href="/blog/itbi-joacaba/">quanto custa o ITBI em Joaçaba</a>.</li>
 </ul>
 
 <h2>Comprar imóvel em Joaçaba com assessoria</h2>
@@ -694,6 +702,7 @@ POSTS = [
         "kicker": "Comprar imóvel",
         "data": "2026-11-15",
         "data_br": "15 de novembro de 2026",
+        "atualizado": "2026-12-18",
         "capa": "/joacaba-2.jpg",
         "capa_alt": "Vista da cidade de Joaçaba, em Santa Catarina, com prédios residenciais e morros ao fundo",
         "capa_credito": CREDITO_JBA,
@@ -752,7 +761,7 @@ POSTS = [
 <h2>Custos além do preço: ITBI, escritura e registro</h2>
 <p>Quem vai comprar imóvel precisa reservar dinheiro para os custos da compra, que não entram no financiamento na maioria dos casos:</p>
 <ul>
-<li><strong>ITBI:</strong> imposto municipal sobre a transmissão do imóvel. A alíquota e a base de cálculo são definidas por cada prefeitura, então o ITBI em Joaçaba pode ser diferente do de Herval d'Oeste ou Luzerna.</li>
+<li><strong>ITBI:</strong> imposto municipal sobre a transmissão do imóvel. A alíquota e a base de cálculo são definidas por cada prefeitura, então o ITBI em Joaçaba pode ser diferente do de Herval d'Oeste ou Luzerna. Em Joaçaba, é de 2% (1% na parte financiada pelo SFH): veja <a href="/blog/itbi-joacaba/">ITBI em Joaçaba</a>.</li>
 <li><strong>Escritura e registro:</strong> taxas de cartório que variam com o valor do imóvel. No financiamento bancário, o contrato do banco costuma substituir a escritura, mas o registro continua obrigatório.</li>
 <li><strong>Avaliação e taxas do banco:</strong> no financiamento, o banco cobra a avaliação do imóvel e pode ter tarifas de contratação.</li>
 </ul>
@@ -770,6 +779,11 @@ POSTS = [
 <p>Comprar um imóvel é uma das maiores decisões financeiras da vida. Um acompanhamento próximo ajuda a evitar os dois extremos: esperar demais ou comprar sem planejamento. Do primeiro cálculo à entrega das chaves, eu acompanho cada etapa com você em Joaçaba, Herval d'Oeste, Luzerna e região.</p>
 <p>Quer ver o que está disponível agora? Confira os <a href="/#imoveis">imóveis à venda</a>.</p>
 """,
+        "faq": [
+            ("Vale a pena comprar imóvel agora em Joaçaba ou esperar?", "Para quem tem reserva de emergência, entrada e uma parcela que cabe em cerca de 30% da renda, comprar costuma valer mais do que esperar, porque os preços dos imóveis subiram acima da inflação nos últimos anos. Esperar faz sentido com dívidas caras, sem reserva ou com mudança de cidade à vista."),
+            ("Quais custos existem além do preço do imóvel?", "ITBI, escritura e registro em cartório e, no financiamento, a avaliação e as tarifas do banco. Em Joaçaba, o ITBI é de 2% do valor do imóvel e cai para 1% na parte financiada pelo Sistema Financeiro da Habitação."),
+            ("Como me preparar para comprar o primeiro imóvel?", "Separe a reserva de emergência, junte a entrada, confira o saldo do FGTS e simule o financiamento com a sua renda. O simulador do site da Manu, corretora de imóveis em Joaçaba (CRECI/SC 54977 F), mostra a parcela e o valor do imóvel que cabe no seu orçamento."),
+        ],
         "fontes": [
             ("Índice FipeZAP: preços de imóveis sobem 6,52% em 2025 (InfoMoney)", "https://www.infomoney.com.br/?p=3162261"),
             ("FipeZAP: preço dos imóveis sobe 0,48% em outubro de 2026 (BP Money)", "https://bpmoney.com.br/educacao-financeira/preco-imoveis-sobe-048-outubro-cidades-mais-caras-fipezap/"),
