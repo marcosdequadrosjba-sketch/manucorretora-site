@@ -35,42 +35,80 @@ CSS = """
 .why li{display:flex;gap:12px;align-items:flex-start;color:var(--muted)}
 .why li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--accent-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238A6A2E' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
 .why strong{color:var(--ink)}
+.svc li{background:var(--bg);border:1px solid var(--line)}
+.svc li strong a{color:var(--ink);text-decoration:none}
+.svc li strong a::after{content:" →";color:var(--accent)}
+@media (max-width:620px){.cards2.svc{grid-template-columns:1fr}}
 """
 
 
-def sobre(e, wa_link):
+SOBRE_FAQ = [
+    ("Quem é a Manu Corretora?", "A Manu é corretora de imóveis em Joaçaba (SC), com registro CRECI/SC 54977-F, mais de 3 anos no mercado imobiliário e pós-graduação em Gestão Empresarial pela UNOESC Joaçaba. Atende quem quer comprar, vender, avaliar ou alugar imóveis em Joaçaba, Herval d'Oeste, Luzerna e região."),
+    ("Em quais cidades a Manu atende?", "Em Joaçaba, Herval d'Oeste, Luzerna e região do Meio-Oeste de Santa Catarina, com casas, apartamentos e terrenos."),
+    ("A Manu ajuda com o financiamento?", "Sim. A Manu orienta todo o financiamento, com apoio de um correspondente bancário de confiança, e o site tem um simulador para comparar a parcela nos principais bancos, com entrada, FGTS e renda."),
+    ("A Manu mostra imóveis de outras imobiliárias?", "Sim. Ela trabalha em parceria com outras imobiliárias e corretores sérios da região, então você tem acesso a mais opções com um único atendimento."),
+    ("A Manu ajuda com a documentação, o ITBI e o cartório?", "Sim. Ela confere a matrícula, organiza os documentos e acompanha o ITBI, a escritura e o registro até a entrega das chaves."),
+    ("Como falar com a Manu?", "Pelo WhatsApp (49) 98898-7121 ou pelo Instagram @manu.corretora.jba."),
+]
+
+
+def sobre(e, wa_link, bairros_html="", posts=()):
+    faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(r)}</p></details>" for q, r in SOBRE_FAQ)
+    artigos = "".join(f'<li><a href="/blog/{p["slug"]}/">{e(p["titulo"])}</a></li>' for p in posts)
     return f'''
 <div class="wrap">
   <nav class="crumbs" aria-label="Você está em"><a href="/">Início</a> › Sobre</nav>
   <div class="about-hero">
-    <img src="/manu.jpg" alt="Manu, corretora de imóveis em Joaçaba" loading="eager">
+    <img src="/manu.jpg" alt="Manu, corretora de imóveis em Joaçaba (SC)" width="680" height="850" loading="eager">
     <div class="inst">
-      <span class="creci">CORRETORA DE IMÓVEIS · CRECI/SC 54977 F</span>
-      <h1 style="font-size:clamp(1.9rem,3.6vw,2.7rem);margin-top:12px">Oi, eu sou a Manu.</h1>
-      <p>Sou corretora de imóveis há mais de 3 anos e pós-graduada em Gestão Empresarial pela UNOESC Joaçaba. Nesse caminho, já ajudei dezenas de famílias a encontrar um lugar para chamar de seu.</p>
-      <p>Atendo em Joaçaba, Herval d'Oeste, Luzerna e região, com foco em casas e apartamentos. Meu trabalho é entender o que você procura, apresentar só o que faz sentido e acompanhar cada etapa da negociação até a entrega das chaves.</p>
+      <span class="creci">CORRETORA DE IMÓVEIS · CRECI/SC 54977-F</span>
+      <h1 style="font-size:clamp(1.9rem,3.6vw,2.7rem);margin-top:12px">Prazer, eu sou a Manu.</h1>
+      <p>Sou corretora de imóveis em <strong>Joaçaba, Herval d'Oeste, Luzerna e região</strong>, e te acompanho do primeiro cálculo até a entrega das chaves.</p>
+      <p>Estou há mais de 3 anos no mercado imobiliário e sou pós-graduada em Gestão Empresarial pela UNOESC Joaçaba. Nesse caminho, já ajudei dezenas de famílias a encontrar um lugar para chamar de seu. Meu trabalho é entender o que você procura, mostrar só o que faz sentido para você e cuidar de cada etapa da compra, da negociação à documentação.</p>
       <ul class="facts">
         <li><strong>+3 anos</strong><span>no mercado imobiliário</span></li>
         <li><strong>Dezenas</strong><span>de famílias atendidas</span></li>
-        <li><strong>Pós-graduada</strong><span>em Gestão Empresarial</span></li>
+        <li><strong>CRECI/SC</strong><span>54977-F</span></li>
       </ul>
     </div>
   </div>
 </div>
 <section class="block alt"><div class="wrap inst">
-  <div class="sec-head"><div><h2>Como eu trabalho</h2></div></div>
+  <div class="sec-head"><div><h2>O que eu faço por você</h2></div></div>
+  <ul class="cards2 svc">
+    <li><strong><a href="/imoveis-em-joacaba/">Comprar</a></strong><span>Casas, apartamentos e terrenos selecionados para o seu perfil e o seu orçamento, inclusive de imobiliárias parceiras.</span></li>
+    <li><strong><a href="{e(wa_link)}" target="_blank" rel="noopener">Vender</a></strong><span>Divulgo e negocio o seu imóvel, com fotos, anúncio no site e no Instagram e transparência dos dois lados.</span></li>
+    <li><strong><a href="/avaliar-imovel/">Avaliar</a></strong><span>Descubra quanto vale o seu imóvel antes de colocar à venda, com base nos preços reais da região.</span></li>
+    <li><strong><a href="/aluguel/">Alugar</a></strong><span>Ajudo quem procura imóvel para alugar e quem quer alugar o seu com segurança.</span></li>
+  </ul>
+</div></section>
+<section class="block"><div class="wrap inst">
+  <div class="sec-head"><div><h2>Você não fica sozinho em nenhuma etapa</h2></div></div>
   <ol class="steps">
-    <li><b>1</b><strong>Conversa inicial</strong><span>Entendo o que você precisa: região, tamanho, faixa de valor e forma de pagamento.</span></li>
-    <li><b>2</b><strong>Seleção e visitas</strong><span>Apresento só os imóveis que combinam com você e acompanho as visitas com hora marcada.</span></li>
+    <li><b>1</b><strong>Conversa inicial</strong><span>Entendo o que você precisa: região, tamanho, valor e forma de pagamento.</span></li>
+    <li><b>2</b><strong>Seleção e visitas</strong><span>Mostro só os imóveis que combinam com você, com hora marcada.</span></li>
     <li><b>3</b><strong>Negociação</strong><span>Cuido da proposta e da negociação, com transparência dos dois lados.</span></li>
-    <li><b>4</b><strong>Financiamento e contrato</strong><span>Oriento sobre o financiamento, com apoio de correspondente bancário de confiança, até a assinatura.</span></li>
+    <li><b>4</b><strong>Financiamento e chaves</strong><span>Oriento o financiamento, com correspondente bancário de confiança, e acompanho ITBI, escritura e registro até a entrega das chaves.</span></li>
   </ol>
+</div></section>
+<section class="block alt"><div class="wrap inst">
+  <div class="sec-head"><div><h2>Quanto fica a sua parcela?</h2></div></div>
+  <p>Simule no meu site antes mesmo de visitar um imóvel: entrada, FGTS, renda e a parcela em cada banco. Leva poucos minutos.</p>
+  <p><a class="btn btn-accent" href="/simulador-financiamento/">Simular financiamento</a></p>
+</div></section>
+<section class="block"><div class="wrap inst">
+  <div class="sec-head"><div><h2>Onde eu atendo</h2></div></div>
+  <p>Atendo em <a href="/imoveis-em-joacaba/">Joaçaba</a>, <a href="/imoveis-em-herval-doeste/">Herval d'Oeste</a>, <a href="/imoveis-em-luzerna/">Luzerna</a> e região do Meio-Oeste catarinense. Veja os imóveis por bairro:</p>
+  {bairros_html}
+  {f'<h2>Conteúdos que escrevi para você</h2><ul>{artigos}</ul>' if artigos else ""}
+  <h2>Perguntas frequentes sobre a Manu</h2>
+  <div class="faq">{faq}</div>
 </div></section>
 <section class="block"><div class="wrap">
   <div class="cta-band">
-    <div><strong>Vamos encontrar seu próximo imóvel?</strong><span>Me conte o que você procura ou peça uma avaliação do seu imóvel.</span></div>
+    <div><strong>Vamos encontrar o seu próximo lar?</strong><span>WhatsApp (49) 98898-7121 · Instagram <a href="https://www.instagram.com/manu.corretora.jba/" target="_blank" rel="noopener" style="color:#fff">@manu.corretora.jba</a></span></div>
     <div class="acts">
-      <a class="btn btn-accent" href="{e(wa_link)}" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      <a class="btn btn-accent" href="{e(wa_link)}" target="_blank" rel="noopener">Fale com a Manu</a>
       <a class="btn btn-call" href="/avaliar-imovel/">Avaliar meu imóvel</a>
     </div>
   </div>

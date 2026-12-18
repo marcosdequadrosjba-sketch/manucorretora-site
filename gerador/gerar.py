@@ -277,9 +277,20 @@ def pagina(titulo, descricao, url, corpo, style, header, footer, wafloat, og_img
     return fixar_whats(doc, msg_whats)
 
 
-AGENTE = {"@type": "RealEstateAgent", "name": "Manu Corretora", "url": SITE + "/", "telephone": "+55 49 98898-7121",
-          "areaServed": ["Joaçaba", "Herval d'Oeste", "Luzerna"],
-          "address": {"@type": "PostalAddress", "addressLocality": "Joaçaba", "addressRegion": "SC", "addressCountry": "BR"}}
+MANU = {"@type": "Person", "@id": SITE + "/sobre/#manu", "name": "Manu", "jobTitle": "Corretora de imóveis",
+        "description": "Corretora de imóveis em Joaçaba (SC), CRECI/SC 54977-F, pós-graduada em Gestão Empresarial pela UNOESC Joaçaba.",
+        "image": SITE + "/manu.jpg", "url": SITE + "/sobre/", "telephone": "+55 49 98898-7121",
+        "identifier": {"@type": "PropertyValue", "propertyID": "CRECI/SC", "value": "54977-F"},
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": "UNOESC Joaçaba"},
+        "worksFor": {"@id": SITE + "/#empresa"}, "sameAs": ["https://www.instagram.com/manu.corretora.jba/"]}
+AGENTE = {"@type": "RealEstateAgent", "@id": SITE + "/#empresa", "name": "Manu Corretora", "alternateName": "Manu Corretora de Imóveis",
+          "description": "Corretora de imóveis em Joaçaba, Herval d'Oeste, Luzerna e região (SC): compra, venda, avaliação e aluguel de casas, apartamentos e terrenos, com orientação de financiamento, ITBI, escritura e registro.",
+          "url": SITE + "/", "telephone": "+55 49 98898-7121", "image": SITE + "/manu.jpg", "logo": SITE + "/logo-manu-g.png",
+          "areaServed": [{"@type": "City", "name": c} for c in ("Joaçaba", "Herval d'Oeste", "Luzerna")],
+          "address": {"@type": "PostalAddress", "addressLocality": "Joaçaba", "addressRegion": "SC", "addressCountry": "BR"},
+          "knowsAbout": ["compra e venda de imóveis", "financiamento imobiliário", "FGTS", "Minha Casa Minha Vida", "ITBI", "escritura e registro de imóveis", "avaliação de imóveis", "mercado imobiliário de Joaçaba"],
+          "sameAs": ["https://www.instagram.com/manu.corretora.jba/"],
+          "founder": {"@id": SITE + "/sobre/#manu"}}
 
 
 def pagina_imovel(p, todos, partes):
@@ -584,9 +595,13 @@ def main():
     gravar(os.path.join(out, "simulador-financiamento", "index.html"), pagina_simulador(todos, partes))
     style, header, footer, wafloat, seo = partes
     msg = "Olá, Manu! Vi seu site e gostaria de mais informações."
-    gravar(os.path.join(out, "sobre", "index.html"), pagina("Sobre a Manu · Corretora de imóveis em Joaçaba (CRECI 54977 F) | Manu Corretora",
-        "Conheça a Manu, corretora de imóveis em Joaçaba, Herval d'Oeste e Luzerna. Pós-graduada em Gestão Empresarial, mais de 3 anos no mercado imobiliário.",
-        f"{SITE}/sobre/", px.sobre(e, wa(msg)), style + px.CSS, header, footer, wafloat, og_img=f"{SITE}/manu.jpg", jsonld=[AGENTE | {"@context": "https://schema.org"}]))
+    sobre_ld = [{"@context": "https://schema.org", "@type": "ProfilePage", "url": f"{SITE}/sobre/", "mainEntity": MANU},
+                AGENTE | {"@context": "https://schema.org"},
+                {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                    {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in px.SOBRE_FAQ]}]
+    gravar(os.path.join(out, "sobre", "index.html"), pagina("Sobre a Manu · Corretora de imóveis em Joaçaba (CRECI/SC 54977-F) | Manu Corretora",
+        "Conheça a Manu, corretora de imóveis em Joaçaba, Herval d'Oeste e Luzerna (CRECI/SC 54977-F). Compra, venda, avaliação e aluguel, com apoio no financiamento, ITBI e cartório.",
+        f"{SITE}/sobre/", px.sobre(e, wa(msg), SEO_BAIRROS, blog.POSTS[:5]), style + px.CSS + blog.CSS, header, footer, wafloat, og_img=f"{SITE}/manu.jpg", jsonld=sobre_ld))
     gravar(os.path.join(out, "avaliar-imovel", "index.html"), pagina("Avaliar imóvel em Joaçaba e região · Quanto vale meu imóvel? | Manu Corretora",
         "Peça a avaliação do seu imóvel em Joaçaba, Herval d'Oeste, Luzerna e região. Preencha os dados e a corretora Manu retorna pelo WhatsApp.",
         f"{SITE}/avaliar-imovel/", px.avaliar(e), style + px.CSS, header, footer, wafloat, msg_whats="Olá, Manu! Gostaria de uma avaliação do meu imóvel."))
@@ -621,10 +636,31 @@ def main():
     gravar(os.path.join(out, "imoveis.json"), json.dumps({p["id"]: p["slug"] for p in todos}, ensure_ascii=False))
 
     hoje = dt.date.today().isoformat()
-    urls = [(SITE + "/", "1.0")] + [(f"{SITE}/{b['slug']}/", "0.8") for b in BUSCAS] + [(f"{SITE}/simulador-financiamento/", "0.8"), (f"{SITE}/sobre/", "0.6"), (f"{SITE}/avaliar-imovel/", "0.7"), (f"{SITE}/politica-de-privacidade/", "0.2"), (f"{SITE}/blog/", "0.6")] + [(f"{SITE}/{bd['slug']}/", "0.7") for bd in bairros.values()] + [(f"{SITE}/blog/{bp['slug']}/", "0.7") for bp in blog.POSTS] + [(f"{SITE}/imovel/{p['slug']}/", "0.9") for p in todos]
+    urls = [(SITE + "/", "1.0")] + [(f"{SITE}/{b['slug']}/", "0.8") for b in BUSCAS] + [(f"{SITE}/simulador-financiamento/", "0.8"), (f"{SITE}/sobre/", "0.6"), (f"{SITE}/avaliar-imovel/", "0.7"), (f"{SITE}/politica-de-privacidade/", "0.2"), (f"{SITE}/blog/", "0.6")] + [(f"{SITE}/{bd['slug']}/", "0.7") for bd in bairros.values()] + [(f"{SITE}/blog/{bp['slug']}/", "0.7", bp.get("atualizado", bp["data"])) for bp in blog.POSTS] + [(f"{SITE}/imovel/{p['slug']}/", "0.9") for p in todos]
     gravar(os.path.join(out, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-           + "".join(f"  <url><loc>{u}</loc><lastmod>{hoje}</lastmod><priority>{pr}</priority></url>\n" for u, pr in urls) + "</urlset>\n")
+           + "".join(f"  <url><loc>{u[0]}</loc><lastmod>{u[2] if len(u) > 2 else hoje}</lastmod><priority>{u[1]}</priority></url>\n" for u in urls) + "</urlset>\n")
+    gravar(os.path.join(out, "llms.txt"), llms_txt(todos, bairros))
     print(f"{len(todos)} imóveis, {len(BUSCAS)} páginas de busca, {len(bairros)} bairros, {len(urls)} endereços no sitemap")
+
+
+def llms_txt(todos, bairros):
+    """Resumo do site em texto simples para assistentes de IA (padrão llms.txt)."""
+    L = ["# Manu Corretora", "",
+         "> Manu é corretora de imóveis em Joaçaba, Santa Catarina (CRECI/SC 54977-F). Atende Joaçaba, Herval d'Oeste, Luzerna e região "
+         "na compra, venda, avaliação e aluguel de casas, apartamentos e terrenos, e orienta o financiamento, o ITBI, a escritura e o registro.", "",
+         "- Contato: WhatsApp (49) 98898-7121 · Instagram @manu.corretora.jba",
+         f"- Imóveis à venda agora: {len(todos)}, atualizados duas vezes por dia a partir do cadastro da corretora.",
+         "- Os preços médios e por bairro das páginas abaixo são calculados com os imóveis à venda no site.", "",
+         "## Sobre", f"- [Sobre a Manu]({SITE}/sobre/): quem é, como trabalha, cidades atendidas e perguntas frequentes", "",
+         "## Imóveis à venda"]
+    L += [f"- [{b['h1']}]({SITE}/{b['slug']}/)" for b in BUSCAS]
+    L += [f"- [Imóveis {pc.prep(bd['nome'])} {bd['nome']}, {bd['cidade']}]({SITE}/{bd['slug']}/)" for bd in bairros.values()]
+    L += ["", "## Ferramentas",
+          f"- [Simulador de financiamento]({SITE}/simulador-financiamento/): parcela por banco com entrada, FGTS e renda",
+          f"- [Avaliar imóvel]({SITE}/avaliar-imovel/): pedido de avaliação de imóvel em Joaçaba e região",
+          f"- [Aluguel]({SITE}/aluguel/)", "", "## Artigos"]
+    L += [f"- [{bp['titulo']}]({SITE}/blog/{bp['slug']}/): {bp['resumo']}" for bp in blog.POSTS]
+    return "\n".join(L) + "\n"
 
 
 if __name__ == "__main__":

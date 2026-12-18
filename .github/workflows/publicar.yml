@@ -32,9 +32,15 @@ jobs:
           python-version: "3.12"
       - name: Gerar páginas dos imóveis
         run: python gerador/gerar.py --saida _site
+      - name: Guardar o sitemap que está no ar (para o IndexNow)
+        run: curl -sf https://manucorretora.com.br/sitemap.xml -o /tmp/sitemap-antigo.xml || true
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
       - id: deploy
         uses: actions/deploy-pages@v4
+      - name: Avisar o Bing das páginas novas (IndexNow)
+        env:
+          EVENTO: ${{ github.event_name }}
+        run: python gerador/indexnow.py _site/sitemap.xml /tmp/sitemap-antigo.xml
