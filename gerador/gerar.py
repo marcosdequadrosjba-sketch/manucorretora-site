@@ -281,7 +281,7 @@ FACEBOOK = "https://www.facebook.com/profile.php?id=61586066410716"
 MANU = {"@type": "Person", "@id": SITE + "/sobre/#manu", "name": "Manu Corretora", "alternateName": ["Manu", "Emanoela Timóteo do Carmo"],
         "givenName": "Emanoela", "familyName": "Timóteo do Carmo", "jobTitle": "Corretora de imóveis",
         "description": "Corretora de imóveis em Joaçaba (SC), CRECI/SC 54977-F, pós-graduada em Gestão Empresarial pela UNOESC Joaçaba.",
-        "image": SITE + "/manu-sobre-8.jpg", "url": SITE + "/sobre/", "telephone": "+55 49 98898-7121",
+        "image": SITE + "/manu-sobre-9.jpg", "url": SITE + "/sobre/", "telephone": "+55 49 98898-7121",
         "identifier": {"@type": "PropertyValue", "propertyID": "CRECI/SC", "value": "54977-F"},
         "alumniOf": {"@type": "CollegeOrUniversity", "name": "UNOESC Joaçaba"},
         "worksFor": {"@id": SITE + "/#empresa"}, "sameAs": ["https://www.instagram.com/manu.corretora.jba/", FACEBOOK]}
