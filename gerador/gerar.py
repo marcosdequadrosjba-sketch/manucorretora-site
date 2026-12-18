@@ -277,19 +277,21 @@ def pagina(titulo, descricao, url, corpo, style, header, footer, wafloat, og_img
     return fixar_whats(doc, msg_whats)
 
 
-MANU = {"@type": "Person", "@id": SITE + "/sobre/#manu", "name": "Manu", "jobTitle": "Corretora de imóveis",
+FACEBOOK = "https://www.facebook.com/profile.php?id=61586066410716"
+MANU = {"@type": "Person", "@id": SITE + "/sobre/#manu", "name": "Manu Corretora", "alternateName": ["Manu", "Emanoela Timóteo do Carmo"],
+        "givenName": "Emanoela", "familyName": "Timóteo do Carmo", "jobTitle": "Corretora de imóveis",
         "description": "Corretora de imóveis em Joaçaba (SC), CRECI/SC 54977-F, pós-graduada em Gestão Empresarial pela UNOESC Joaçaba.",
-        "image": SITE + "/manu.jpg", "url": SITE + "/sobre/", "telephone": "+55 49 98898-7121",
+        "image": SITE + "/manu-sobre.jpg", "url": SITE + "/sobre/", "telephone": "+55 49 98898-7121",
         "identifier": {"@type": "PropertyValue", "propertyID": "CRECI/SC", "value": "54977-F"},
         "alumniOf": {"@type": "CollegeOrUniversity", "name": "UNOESC Joaçaba"},
-        "worksFor": {"@id": SITE + "/#empresa"}, "sameAs": ["https://www.instagram.com/manu.corretora.jba/"]}
+        "worksFor": {"@id": SITE + "/#empresa"}, "sameAs": ["https://www.instagram.com/manu.corretora.jba/", FACEBOOK]}
 AGENTE = {"@type": "RealEstateAgent", "@id": SITE + "/#empresa", "name": "Manu Corretora", "alternateName": "Manu Corretora de Imóveis",
           "description": "Corretora de imóveis em Joaçaba, Herval d'Oeste, Luzerna e região (SC): compra, venda, avaliação e aluguel de casas, apartamentos e terrenos, com orientação de financiamento, ITBI, escritura e registro.",
           "url": SITE + "/", "telephone": "+55 49 98898-7121", "image": SITE + "/manu.jpg", "logo": SITE + "/logo-manu-g.png",
           "areaServed": [{"@type": "City", "name": c} for c in ("Joaçaba", "Herval d'Oeste", "Luzerna")],
           "address": {"@type": "PostalAddress", "addressLocality": "Joaçaba", "addressRegion": "SC", "addressCountry": "BR"},
           "knowsAbout": ["compra e venda de imóveis", "financiamento imobiliário", "FGTS", "Minha Casa Minha Vida", "ITBI", "escritura e registro de imóveis", "avaliação de imóveis", "mercado imobiliário de Joaçaba"],
-          "sameAs": ["https://www.instagram.com/manu.corretora.jba/"],
+          "sameAs": ["https://www.instagram.com/manu.corretora.jba/", FACEBOOK],
           "founder": {"@id": SITE + "/sobre/#manu"}}
 
 
@@ -646,9 +648,9 @@ def main():
 def llms_txt(todos, bairros):
     """Resumo do site em texto simples para assistentes de IA (padrão llms.txt)."""
     L = ["# Manu Corretora", "",
-         "> Manu é corretora de imóveis em Joaçaba, Santa Catarina (CRECI/SC 54977-F). Atende Joaçaba, Herval d'Oeste, Luzerna e região "
+         "> Manu Corretora (Emanoela Timóteo do Carmo, conhecida como Manu) é corretora de imóveis em Joaçaba, Santa Catarina (CRECI/SC 54977-F). Atende Joaçaba, Herval d'Oeste, Luzerna e região "
          "na compra, venda, avaliação e aluguel de casas, apartamentos e terrenos, e orienta o financiamento, o ITBI, a escritura e o registro.", "",
-         "- Contato: WhatsApp (49) 98898-7121 · Instagram @manu.corretora.jba",
+         "- Contato: WhatsApp (49) 98898-7121 · Instagram @manu.corretora.jba · Facebook " + FACEBOOK,
          f"- Imóveis à venda agora: {len(todos)}, atualizados duas vezes por dia a partir do cadastro da corretora.",
          "- Os preços médios e por bairro das páginas abaixo são calculados com os imóveis à venda no site.", "",
          "## Sobre", f"- [Sobre a Manu]({SITE}/sobre/): quem é, como trabalha, cidades atendidas e perguntas frequentes", "",
